@@ -1,6 +1,6 @@
 ### [DiffShot](https://github.com/JinYunhwa/DiffShot) · 웹 화면 비교 도구
 
-배포 후 어떤 부분이 달라졌는지 데스크톱과 모바일 화면에서 확인할 수 있습니다. Playwright로 같은 크기의 화면을 캡처하고, 달라진 픽셀을 표시합니다.
+Playwright로 배포 전후의 웹페이지를 캡처하고, 달라진 부분을 슬라이더와 픽셀 강조 표시로 보여줍니다.
 
 [비교 데모](https://github.com/JinYunhwa/DiffShot/blob/main/demo/compare.gif)　·　[CLI와 CI](https://github.com/JinYunhwa/DiffShot#cli와-ci)　·　[릴리스](https://github.com/JinYunhwa/DiffShot/releases)
 
